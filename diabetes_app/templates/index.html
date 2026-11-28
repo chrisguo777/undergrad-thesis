@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>糖尿病风险预测</title>
+</head>
+<body>
+    <h2>糖尿病风险预测</h2>
+    <form method="post">
+        {% for name in feature_names %}
+            <label>{{ name }}: <input type="number" step="any" name="{{ name }}" required></label><br>
+        {% endfor %}
+        <button type="submit">预测</button>
+    </form>
+    {% if prediction is not none %}
+        <h3>预测类别：{{ prediction }}</h3>
+        <h4>各类别概率：</h4>
+        <ul>
+            {% for p in proba %}
+                <li>{{ loop.index0 }}: {{ "%.4f"|format(p) }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</body>
+</html>

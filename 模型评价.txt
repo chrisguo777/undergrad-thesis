@@ -1,0 +1,31 @@
+原始模型
+Best parameters: {'colsample_bytree': 1.0, 'learning_rate': 0.1, 'max_depth': 10, 'n_estimators': 200, 'subsample': 0.8}
+Precision: 0.7632
+Recall: 0.8347
+AUC: 0.8359
+F1 Score: 0.4142
+
+smote 3，5模型
+Best parameters: {'colsample_bytree': 0.8, 'learning_rate': 0.05, 'max_depth': 8, 'n_estimators': 200, 'subsample': 0.8}
+Precision: 0.7732
+Recall: 0.7746
+AUC: 0.7869
+F1 Score: 0.4409
+
+smote 3，5 贝叶斯阈值模型
+Precision: 0.7731
+Recall: 0.7745
+AUC: 0.7834
+F1 Score: 0.4361
+
+smoteENN 贝叶斯阈值模型
+Precision: 0.7975
+Recall: 0.6689
+AUC: 0.7704
+F1 Score: 0.4333
+
+SmoteENN模型
+Precision: 0.7959
+Recall: 0.6781
+AUC: 0.7730
+F1 Score: 0.4374

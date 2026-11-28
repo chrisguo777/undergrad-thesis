@@ -1,0 +1,29 @@
+For smote fix1 2 model
+Precision: 0.7675
+Recall: 0.7790
+AUC: 0.8001
+Test F1 Score: 0.7704
+
+For origin-origin
+
+Best parameters: {'colsample_bytree': 1.0, 'learning_rate': 0.1, 'max_depth': 10, 'n_estimators': 200, 'subsample': 0.8}
+Precision: 0.7632
+Recall: 0.8347
+AUC: 0.8359
+F1 Score: 0.7898
+
+For smote(3,5)-origin
+
+Best parameter:Best parameters: {'colsample_bytree': 1.0, 'learning_rate': 0.1, 'max_depth': 10, 'n_estimators': 200, 'subsample': 0.8}
+Precision: 0.7844
+Recall: 0.7860
+AUC: 0.7870
+F1 Score: 0.7847
+
+fix method model
+
+Precision: 0.7938
+Recall: 0.7919
+AUC: 0.783
+F1 Score: 0.7927
+

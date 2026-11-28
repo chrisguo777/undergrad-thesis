@@ -1,0 +1,13 @@
+# Datasets and resampled training data (public source data, re-downloadable)
+*.csv
+*.xlsx
+
+# Editor settings
+.vscode/
+
+# Personal photo-resizing helper, not part of the thesis
+photo.ipynb
+
+# Python caches
+__pycache__/
+.ipynb_checkpoints/

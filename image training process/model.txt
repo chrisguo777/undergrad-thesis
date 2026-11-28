@@ -1,0 +1,29 @@
+for smote-origin method in this data
+
+Best parameters: {'colsample_bytree': 0.8, 'learning_rate': 0.1, 'max_depth': 10, 'n_estimators': 200, 'subsample': 0.8}
+Recall: 0.6319
+Test Log Loss: 0.8035
+Precision: 0.7967
+AUC: 0.7618
+F1 Score: 0.6973
+
+For origin-origin
+
+Best parameters: {'colsample_bytree': 1.0, 'learning_rate': 0.1, 'max_depth': 10, 'n_estimators': 200, 'subsample': 0.8}
+Recall: 0.8185
+Test Log Loss: 0.4898
+Precision: 0.7390
+AUC: 0.8077
+F1 Score: 0.7672
+
+For smote(3,2)-origin method
+Best parameter:Best parameters: {'colsample_bytree': 1.0, 'learning_rate': 0.1, 'max_depth': 10, 'n_estimators': 200, 'subsample': 0.8}
+Recall: 0.7762
+Test Log Loss: 0.5553
+Precision: 0.7716
+AUC: 0.7906
+F1 Score: 0.7701
+
+For smote smote
+Testing parameters: {'colsample_bytree': 1.0, 'learning_rate': 0.05, 'max_depth': 6, 'n_estimators': 100, 'subsample': 0.8}
+Accuracy: 0.6313, F1 Score: 0.6941
